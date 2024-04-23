@@ -5,7 +5,7 @@
 4. Search in playlist: keep tapping enter to cycle between search result
 5. Playlist view
 ![Playlist item](https://github.com/AnesHamdani08/QuickBeat/assets/38377619/2aeae070-68e8-4870-af6d-1552a0b72c96)
-_**Ordered sideways**_
+* _**Ordered sideways**_
 1. Preview
 2. Remove from playlist
 3. Title/First Artist
