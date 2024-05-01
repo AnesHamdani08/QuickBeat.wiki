@@ -3,9 +3,12 @@ LAN Music Sharing allows you to access your library from any device connected to
 ![image](https://github.com/AnesHamdani08/QuickBeat/assets/38377619/e04f4475-ebd2-41c8-adfe-ed535c476ea1)
 1. Server online status
 2. API toggle: Enable/Disable player controls from the web portal
+>  [QuickLink](https://github.com/AnesHamdani08/QuickBeat/wiki/QuickLink)
 3. Server port
 4. Server controls
 5. Automatic firewall configurator
+6. Open web portal in the default brower
+7. Play current media to the selected renderer in [Local Network](https://github.com/AnesHamdani08/QuickBeat/wiki/UI:-Local-Network)
 
 ***
 # Web portal
