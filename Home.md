@@ -13,3 +13,5 @@ Here's QuickLinks to help you navigate
 8. [QuickLink](https://github.com/AnesHamdani08/QuickBeat/wiki/QuickLink)
 9. [Tag Editor](https://github.com/AnesHamdani08/QuickBeat/wiki/Tag-Editor)
 10. [View](https://github.com/AnesHamdani08/QuickBeat/wiki/Top-Menu:-View)
+# Features
+11. [IPC (Inter-process communication)](https://github.com/AnesHamdani08/QuickBeat/wiki/IPC-(Inter%E2%80%90process-communication))
