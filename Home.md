@@ -17,3 +17,4 @@ Here's QuickLinks to help you navigate
 11. [IPC (Inter-process communication)](https://github.com/AnesHamdani08/QuickBeat/wiki/IPC-(Inter%E2%80%90process-communication))
 12. [InfoTip](https://github.com/AnesHamdani08/QuickBeat/wiki/InfoTip)
 13. [A-B Loop](https://github.com/AnesHamdani08/QuickBeat/wiki/A%E2%80%90B-Loop)
+14. [Sleep Timer](https://github.com/AnesHamdani08/QuickBeat/wiki/Sleep-Timer)
