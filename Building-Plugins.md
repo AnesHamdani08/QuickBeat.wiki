@@ -1,0 +1,1 @@
+This page will contain the documentation on how to build a plugin for the app
