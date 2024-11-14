@@ -19,3 +19,7 @@ Here's QuickLinks to help you navigate
 13. [A-B Loop](https://github.com/AnesHamdani08/QuickBeat/wiki/A%E2%80%90B-Loop)
 14. [Sleep Timer](https://github.com/AnesHamdani08/QuickBeat/wiki/Sleep-Timer)
 15. [Discord Rich Presence](https://github.com/AnesHamdani08/QuickBeat/wiki/Discord-Rich-Presence)
+# Plugins
+16. [Building Plugins](https://github.com/AnesHamdani08/QuickBeat/wiki/Building-Plugins)
+17. [Available Proxies](https://github.com/AnesHamdani08/QuickBeat/wiki/Plugins:-Available-Plugins)
+17. [Plugins Roadmap](#)
