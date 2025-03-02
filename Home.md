@@ -21,5 +21,5 @@ Here's QuickLinks to help you navigate
 15. [Discord Rich Presence](https://github.com/AnesHamdani08/QuickBeat/wiki/Discord-Rich-Presence)
 # Plugins
 16. [Building Plugins](https://github.com/AnesHamdani08/QuickBeat/wiki/Building-Plugins)
-17. [Available Proxies](https://github.com/AnesHamdani08/QuickBeat/wiki/Plugins:-Available-Plugins)
+17. [Available Proxies](https://github.com/AnesHamdani08/QuickBeat/wiki/Plugins:-Available-Proxies)
 17. [Plugins Roadmap](#)
